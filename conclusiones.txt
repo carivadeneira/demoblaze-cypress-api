@@ -1,0 +1,13 @@
+Conclusiones y Hallazgos
+
+1) Datos dinámicos
+   - Se utiliza un username aleatorio para garantizar que el primer signup sea exitoso y reproducible.
+
+2) Aserciones robustas
+   - Dado que Demoblaze puede responder con texto o JSON y diferentes claves (p. ej., `Auth_token` o `token`), las validaciones aceptan múltiples formatos.
+
+3) Evidencia nativa
+   - Cypress genera video automáticamente y screenshots si ocurre alguna falla, sin depender de reporters externos.
+
+4) Extensibilidad
+   - Fácil de escalar añadiendo más casos (e.g., bloqueo por intentos, validación de campos vacíos, etc.) o integrando reporters (JUnit/Mochawesome) si se requiere.
